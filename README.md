@@ -1,27 +1,45 @@
-# 🌍 AI Language Translator
+# AI Language Translator
 
-## 📌 Description
-An AI-powered language translation application developed using Python and Streamlit for the CodeAlpha Artificial Intelligence Internship.
+A text translation web application developed using Python and Streamlit as part of the CodeAlpha Artificial Intelligence Internship.
 
-## 🚀 Features
-- Translate text into multiple languages
-- User-friendly interface
-- Error handling
-- Professional sidebar
-- Responsive layout
+## Features
+- Translate text between supported languages.
+- Select source and target languages.
+- Display the translated result in the application.
+- Basic input validation and error handling.
 
-## 🛠 Technologies Used
+## Tech Stack
 - Python
 - Streamlit
-- Deep Translator
+- deep-translator
 
-## ▶️ How to Run
+## Supported Languages
+English, Hindi, Kannada, French, German, Spanish, Japanese and Chinese.
 
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
+## Run Locally
 
-## 👩‍💻 Developer
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/Apoorva-2108-creator/CodeAlpha_ProjectName.git
+   cd CodeAlpha_ProjectName
+   ```
 
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Start the Streamlit app:
+   ```bash
+   streamlit run app.py
+   ```
+
+## Notes
+- Translation is provided through the `deep-translator` package and requires an internet connection.
+- Translation availability may depend on the underlying translation service.
+
+## Internship
+CodeAlpha — Artificial Intelligence Internship
+
+## Author
 Apoorva Ankalagi
